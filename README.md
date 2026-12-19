@@ -1,12 +1,12 @@
 <!-- ───────────── Animated header ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=2B2724&height=200&section=header&text=Juicywastaken&fontSize=60&fontColor=F3ECE2&fontAlignY=44&animation=fadeIn&desc=juiclvies-sudo&descAlignY=67&descSize=18" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=2B2724&height=200&section=header&text=Juicy&fontSize=60&fontColor=F3ECE2&fontAlignY=44&animation=fadeIn&desc=juiclvies-sudo&descAlignY=67&descSize=18" width="100%" alt="header" />
 </p>
 
 <!-- Typing lines: change the text after lines= (separate lines with ;  and use + for spaces) -->
 <p align="center">
   <a href="https://github.com/juiclvies-sudo">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=C2562F&center=true&vCenter=true&width=600&height=50&lines=Hi+there%2C+I'm+Juicywastaken+%F0%9F%91%8B;Welcome+to+my+corner+of+GitHub+%E2%9C%A8;Building+things+with+JavaScript+%F0%9F%9A%80" alt="typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=C2562F&center=true&vCenter=true&width=600&height=50&lines=Hi+there%2C+I'm+Juicy+%F0%9F%91%8B;Welcome+to+my+corner+of+GitHub+%E2%9C%A8;Building+things+with+JavaScript+%F0%9F%9A%80" alt="typing intro" />
   </a>
 </p>
 
