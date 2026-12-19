@@ -26,7 +26,7 @@
         <animate attributeName="cy" values="210;120;190;210" dur="19s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <rect width="854" height="200" filter="url(#grain)" opacity="0.22" style="mix-blend-mode:overlay"/>
+    <rect width="854" height="200" filter="url(#grain)" opacity="0.4" style="mix-blend-mode:overlay"/>
     <g font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#F3ECE2">
       <text x="427" y="104" font-size="60" font-weight="700" letter-spacing="-1">Juicy
         <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
