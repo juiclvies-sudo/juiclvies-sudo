@@ -28,8 +28,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=juiclvies-sudo&background=0D1117&border=30363D&ring=E07A52&fire=E07A52&currStreakNum=E8DCCB&sideNums=E8DCCB&currStreakLabel=E07A52&sideLabels=9DB092&dates=8B949E&stroke=30363D&border_radius=14" />
-    <img src="https://streak-stats.demolab.com?user=juiclvies-sudo&background=FFFFFF&border=D0D7DE&ring=C2562F&fire=C2562F&currStreakNum=2B2724&sideNums=2B2724&currStreakLabel=C2562F&sideLabels=6F8467&dates=8A8079&stroke=D0D7DE&border_radius=14" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=juiclvies-sudo&timezone=Asia/Bangkok&background=0D1117&border=30363D&ring=E07A52&fire=E07A52&currStreakNum=E8DCCB&sideNums=E8DCCB&currStreakLabel=E07A52&sideLabels=9DB092&dates=8B949E&stroke=30363D&border_radius=14" />
+    <img src="https://streak-stats.demolab.com?user=juiclvies-sudo&timezone=Asia/Bangkok&background=FFFFFF&border=D0D7DE&ring=C2562F&fire=C2562F&currStreakNum=2B2724&sideNums=2B2724&currStreakLabel=C2562F&sideLabels=6F8467&dates=8A8079&stroke=D0D7DE&border_radius=14" alt="GitHub streak" />
   </picture>
 </p>
 
