@@ -67,4 +67,4 @@
   <img src="https://capsule-render.vercel.app/api?type=soft&color=2B2724&height=80&section=footer&text=thanks%20for%20stopping%20by&fontSize=18&fontColor=C9BBA8&fontAlignY=52&animation=fadeIn" width="100%" alt="footer" />
 </p>
 
-<!-- Animated emoji: Microsoft Fluent UI Emoji Animated (MIT), resized copies in assets/emoji with their licence -->
+<!-- Animated emoji: Microsoft Fluent UI Emoji Animated (MIT licence), resized copies live in assets/emoji with their licence file -->
