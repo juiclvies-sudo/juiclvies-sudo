@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-3d.yml", ".github/profile-3d-settings.json"]
+    paths: [".github/workflows/profile-3d.yml", ".github/profile-3d-settings.json", ".github/scripts/remove-language-pie.py"]
 
 permissions:
   contents: write
@@ -22,6 +22,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
+      - name: Remove the language pie
+        run: python3 -I .github/scripts/remove-language-pie.py profile-3d-contrib/profile-clay.svg
       - name: Commit & push
         run: |
           git config user.name github-actions

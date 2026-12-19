@@ -1,6 +1,6 @@
-<!-- ───────────── Animated header ───────────── -->
+<!-- ───────────── Animated header: assets/banner.svg (drifting clay glow + film grain) ───────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=2B2724&height=200&section=header&text=Juicy&fontSize=60&fontColor=F3ECE2&fontAlignY=44&animation=fadeIn&desc=juiclvies-sudo&descAlignY=67&descSize=18" width="100%" alt="header" />
+  <img src="assets/banner.svg" width="100%" alt="Juicy" />
 </p>
 
 <!-- Typing lines: change the text after lines= (separate lines with ;  and use + for spaces) -->
@@ -18,7 +18,7 @@
 
 ### Contribution universe
 
-<!-- Animated 3D graph + language pie + activity radar in a clay-and-ink theme that follows light/dark mode.
+<!-- Animated 3D graph + activity radar (the language pie is removed by .github/scripts/remove-language-pie.py) in a clay-and-ink theme that follows light/dark mode.
      Regenerated daily by .github/workflows/profile-3d.yml (colours live in .github/profile-3d-settings.json) -->
 <p align="center">
   <img src="profile-3d-contrib/profile-clay.svg" width="100%" alt="3D contribution graph" />
